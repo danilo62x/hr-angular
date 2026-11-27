@@ -1,0 +1,406 @@
+{
+  "brand": "Nimbus HR",
+  "common": {
+    "theme": "Theme",
+    "search": "Search...",
+    "noResults": "No results found",
+    "previous": "Previous",
+    "next": "Next",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "viewAll": "View all",
+    "all": "All",
+    "close": "Close",
+    "back": "Back"
+  },
+  "nav": {
+    "jobs": "Jobs",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Sign in",
+    "dashboard": "Dashboard",
+    "seeJobs": "See jobs"
+  },
+  "appNav": {
+    "main": "Main",
+    "operations": "Operations",
+    "config": "Configuration",
+    "dashboard": "Dashboard",
+    "employees": "Employees",
+    "recruitment": "Recruitment",
+    "time": "Time & Attendance",
+    "leave": "Time Off",
+    "payroll": "Payroll",
+    "settings": "Settings",
+    "collapse": "Collapse menu",
+    "logout": "Log out",
+    "notifications": "Notifications",
+    "searchPlaceholder": "Search employee, job...",
+    "proTitle": "Recruitment",
+    "proDesc": "20 candidates in pipeline",
+    "viewAts": "Open ATS"
+  },
+  "notifications": {
+    "newCandidate": "{{name}} applied for a job",
+    "leaveRequest": "{{name}} requested time off",
+    "birthday": "Today is {{name}}'s birthday"
+  },
+  "cookie": {
+    "title": "We use cookies",
+    "desc": "We use cookies to improve your experience.",
+    "policy": "Privacy policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "landing": {
+    "hero": {
+      "badge": "We're hiring",
+      "title": "Build your career with us",
+      "subtitle": "We're a team passionate about product, data and people. Come grow in an environment that values autonomy, diversity and real impact.",
+      "ctaPrimary": "See open roles",
+      "ctaSecondary": "Explore our culture"
+    },
+    "stats": {
+      "people": "People on the team",
+      "nps": "eNPS",
+      "remote": "Remote work",
+      "tenure": "Average tenure"
+    },
+    "values": {
+      "title": "Our values",
+      "subtitle": "What drives us every day",
+      "items": {
+        "people": { "title": "People first", "desc": "We care for those who care for our product and customers." },
+        "ownership": { "title": "Own the outcome", "desc": "Autonomy with accountability: you decide and you deliver." },
+        "growth": { "title": "Continuous growth", "desc": "Career tracks, mentorship and a learning budget." },
+        "diversity": { "title": "Diversity", "desc": "Diverse teams build better products." },
+        "transparency": { "title": "Transparency", "desc": "Goals, numbers and decisions open to everyone." },
+        "balance": { "title": "Balance", "desc": "Flexible hours and respect for your time." }
+      }
+    },
+    "benefits": {
+      "title": "Benefits",
+      "subtitle": "A package built around your well-being",
+      "items": {
+        "health": "Health and dental plan",
+        "remote": "Remote or hybrid work",
+        "learning": "Annual learning budget",
+        "vacation": "Flexible time off",
+        "equity": "Stock options",
+        "wellness": "Gym pass and mental health support"
+      }
+    },
+    "featured": {
+      "title": "Featured roles",
+      "subtitle": "Positions open right now",
+      "viewAll": "View all jobs"
+    },
+    "testimonials": {
+      "title": "What our people say",
+      "t1": "In three years I grew from junior to senior with real support from leadership. Best environment I've ever had.",
+      "t2": "The autonomy here makes me the owner of my work. Goals are clear and the team is amazing.",
+      "t3": "Truly remote culture: documentation, async rituals and respect for focus. Highly recommend."
+    },
+    "cta": {
+      "title": "Ready for your next step?",
+      "subtitle": "Check out our open roles and apply in minutes.",
+      "button": "See jobs"
+    },
+    "footer": {
+      "tagline": "People management for fast-growing teams.",
+      "rights": "All rights reserved.",
+      "privacy": "Privacy",
+      "docs": "Documentation",
+      "help": "Help"
+    }
+  },
+  "jobs": {
+    "title": "Open roles",
+    "subtitle": "Find the right opportunity for you",
+    "search": "Search job...",
+    "viewJob": "View job",
+    "apply": "Apply",
+    "openings": "{{count}} opening",
+    "openings_other": "{{count}} openings",
+    "candidates": "{{count}} candidate",
+    "candidates_other": "{{count}} candidates",
+    "empty": "No jobs match these filters.",
+    "requirements": "Requirements",
+    "benefits": "Benefits",
+    "about": "About the role",
+    "salaryRange": "Salary range",
+    "filters": {
+      "allDepartments": "All departments",
+      "allModes": "All work modes"
+    },
+    "levels": { "junior": "Junior", "mid": "Mid", "senior": "Senior", "lead": "Lead" },
+    "modes": { "remote": "Remote", "hybrid": "Hybrid", "onsite": "On-site" },
+    "statuses": { "open": "Open", "paused": "Paused", "closed": "Closed" },
+    "applyForm": {
+      "title": "Apply for {{job}}",
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "linkedin": "LinkedIn",
+      "message": "Message (optional)",
+      "submit": "Submit application",
+      "success": "Application submitted successfully!"
+    }
+  },
+  "about": {
+    "title": "About Nimbus",
+    "subtitle": "People-management technology, built by people.",
+    "storyTitle": "Our story",
+    "story": "Founded in 2018, Nimbus was born to simplify people management at fast-growing companies. Today we're a multidisciplinary team spread across Brazil.",
+    "missionTitle": "Mission",
+    "mission": "Make people management human, simple and data-driven.",
+    "visionTitle": "Vision",
+    "vision": "To be the HR platform of choice for companies that put people first.",
+    "statsTitle": "Nimbus in numbers"
+  },
+  "contact": {
+    "title": "Get in touch",
+    "subtitle": "Questions about roles or processes? We're here.",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send message",
+    "success": "Message sent! We'll get back to you soon.",
+    "infoTitle": "Other ways to reach us",
+    "email_": "Email",
+    "phone": "Phone",
+    "address": "Address"
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Access the HR dashboard",
+    "registerTitle": "Create account",
+    "registerSubtitle": "Start managing your team",
+    "forgotTitle": "Reset password",
+    "forgotSubtitle": "We'll send you a reset link",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "remember": "Remember me",
+    "forgot": "Forgot password?",
+    "loginCta": "Sign in",
+    "loggingIn": "Signing in...",
+    "registerCta": "Create account",
+    "registering": "Creating...",
+    "forgotCta": "Send link",
+    "sending": "Sending...",
+    "backToLogin": "Back to login",
+    "noAccount": "No account?",
+    "hasAccount": "Already have an account?",
+    "agree": "I agree to the terms of use and privacy policy.",
+    "loginError": "Could not authenticate. Check your details.",
+    "loginSuccess": "Signed in successfully!",
+    "registerSuccess": "Account created successfully!",
+    "forgotSuccess": "If the email exists, we've sent a recovery link.",
+    "demoTitle": "Demo account",
+    "demoHint": "Any email and password also work.",
+    "errors": { "agree": "You must accept the terms." }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Hi, {{name}} — here's your team overview.",
+    "kpis": {
+      "headcount": "Headcount",
+      "turnover": "Turnover",
+      "absenteeism": "Absenteeism",
+      "payroll": "Payroll cost"
+    },
+    "headcountTitle": "Headcount evolution",
+    "departmentTitle": "Headcount by department",
+    "hiresTitle": "Hires vs Terminations",
+    "birthdaysTitle": "Birthdays this month",
+    "noBirthdays": "No birthdays this month.",
+    "pendingTitle": "Pending requests",
+    "noPending": "No pending requests.",
+    "hires": "Hires",
+    "terminations": "Terminations"
+  },
+  "employees": {
+    "title": "Employees",
+    "subtitle": "Manage the team and profiles",
+    "new": "New employee",
+    "viewProfile": "View profile",
+    "viewGrid": "Cards",
+    "viewTable": "Table",
+    "columns": {
+      "name": "Name",
+      "role": "Role",
+      "department": "Department",
+      "manager": "Manager",
+      "admission": "Hired",
+      "salary": "Salary",
+      "status": "Status",
+      "contract": "Contract"
+    },
+    "statuses": { "active": "Active", "vacation": "On vacation", "leave": "On leave", "terminated": "Terminated" },
+    "contracts": { "clt": "Full-time", "pj": "Contractor", "intern": "Intern" },
+    "filters": {
+      "allDepartments": "All departments",
+      "allStatuses": "All statuses",
+      "allContracts": "All contracts"
+    },
+    "profile": {
+      "title": "Employee profile",
+      "contact": "Contact",
+      "job": "Job details",
+      "tenure": "Tenure",
+      "documents": "Documents",
+      "history": "History",
+      "doc1": "Employment contract.pdf",
+      "doc2": "ID documents.pdf",
+      "doc3": "Proof of address.pdf",
+      "event1": "Hired",
+      "event2": "Promoted to senior",
+      "event3": "Latest performance review"
+    },
+    "removed": "Employee removed."
+  },
+  "ats": {
+    "title": "Recruitment",
+    "subtitle": "Track candidates through the pipeline",
+    "allJobs": "All jobs",
+    "dragHint": "Drag to move stage",
+    "dropHere": "Drop here",
+    "moved": "Candidate moved to {{stage}}",
+    "moveTo": "Move to",
+    "candidate": {
+      "title": "Candidate",
+      "appliedFor": "Job",
+      "source": "Source",
+      "appliedAt": "Applied",
+      "rating": "Rating",
+      "resume": "Résumé summary",
+      "stage": "Stage"
+    }
+  },
+  "stages": {
+    "triagem": "Screening",
+    "entrevista": "Interview",
+    "teste": "Assessment",
+    "proposta": "Offer",
+    "contratado": "Hired",
+    "reprovado": "Rejected"
+  },
+  "time": {
+    "title": "Time & Attendance",
+    "subtitle": "Entries, lateness and hour bank",
+    "from": "From",
+    "to": "To",
+    "columns": {
+      "employee": "Employee",
+      "date": "Date",
+      "clockIn": "Clock in",
+      "clockOut": "Clock out",
+      "late": "Late",
+      "balance": "Hour bank",
+      "status": "Status"
+    },
+    "statuses": { "present": "Present", "late": "Late", "absent": "Absent", "remote": "Remote" },
+    "lateBy": "{{min}} min",
+    "summary": {
+      "present": "Present",
+      "late": "Late",
+      "absent": "Absences",
+      "balance": "Bank balance"
+    },
+    "empty": "No entries in this period."
+  },
+  "leave": {
+    "title": "Time Off",
+    "subtitle": "Approve requests and view the team calendar",
+    "new": "New request",
+    "columns": {
+      "employee": "Employee",
+      "type": "Type",
+      "period": "Period",
+      "days": "Days",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "types": { "vacation": "Vacation", "sick": "Sick leave", "personal": "Personal", "maternity": "Maternity", "remote": "Remote" },
+    "statuses": { "pending": "Pending", "approved": "Approved", "rejected": "Rejected" },
+    "daysCount": "{{count}} day",
+    "daysCount_other": "{{count}} days",
+    "approve": "Approve",
+    "reject": "Reject",
+    "approved": "Request approved.",
+    "rejected": "Request rejected.",
+    "resolved": "Resolved",
+    "pendingTab": "Pending",
+    "calendarTab": "Calendar",
+    "empty": "No requests."
+  },
+  "payroll": {
+    "title": "Payroll",
+    "subtitle": "Payslips by period",
+    "period": "Period",
+    "total": "Total payroll cost",
+    "headcount": "Employees",
+    "average": "Average per employee",
+    "export": "Export",
+    "exported": "Payslip exported (mock).",
+    "gross": "Gross",
+    "net": "Net",
+    "deductionsTotal": "Deductions",
+    "items": {
+      "baseSalary": "Base salary",
+      "benefits": "Benefits",
+      "bonus": "Bonus",
+      "inss": "Social security",
+      "irrf": "Income tax",
+      "transport": "Transport"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your account, company and notifications",
+    "tabs": { "profile": "Profile", "company": "Company", "departments": "Departments", "notifications": "Notifications" },
+    "profile": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "company": "Company",
+      "changePhoto": "Change photo",
+      "save": "Save changes",
+      "saved": "Profile updated."
+    },
+    "company": {
+      "name": "Name",
+      "legalName": "Legal name",
+      "cnpj": "Tax ID",
+      "city": "City",
+      "save": "Save",
+      "saved": "Company details saved."
+    },
+    "departments": {
+      "desc": "Company departments and headcount.",
+      "people": "{{count}} person",
+      "people_other": "{{count}} people"
+    },
+    "notifications": {
+      "email": "Email",
+      "emailDesc": "Summaries and alerts by email",
+      "push": "Push",
+      "pushDesc": "Browser notifications",
+      "candidates": "Candidates",
+      "candidatesDesc": "Notify about new candidates",
+      "leave": "Time off",
+      "leaveDesc": "Notify about new requests",
+      "saved": "Preferences saved."
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "The page you're looking for doesn't exist or was moved.",
+    "home": "Back home",
+    "dashboard": "Go to dashboard"
+  }
+}

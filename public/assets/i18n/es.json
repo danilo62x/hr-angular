@@ -1,0 +1,406 @@
+{
+  "brand": "Nimbus RH",
+  "common": {
+    "theme": "Tema",
+    "search": "Buscar...",
+    "noResults": "No se encontraron resultados",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "viewAll": "Ver todos",
+    "all": "Todos",
+    "close": "Cerrar",
+    "back": "Volver"
+  },
+  "nav": {
+    "jobs": "Vacantes",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "login": "Entrar",
+    "dashboard": "Panel",
+    "seeJobs": "Ver vacantes"
+  },
+  "appNav": {
+    "main": "Principal",
+    "operations": "Operaciones",
+    "config": "Configuración",
+    "dashboard": "Panel",
+    "employees": "Empleados",
+    "recruitment": "Reclutamiento",
+    "time": "Asistencia",
+    "leave": "Ausencias",
+    "payroll": "Nómina",
+    "settings": "Ajustes",
+    "collapse": "Contraer menú",
+    "logout": "Salir",
+    "notifications": "Notificaciones",
+    "searchPlaceholder": "Buscar empleado, vacante...",
+    "proTitle": "Reclutamiento",
+    "proDesc": "20 candidatos en el pipeline",
+    "viewAts": "Abrir ATS"
+  },
+  "notifications": {
+    "newCandidate": "{{name}} se postuló a una vacante",
+    "leaveRequest": "{{name}} solicitó una ausencia",
+    "birthday": "Hoy es el cumpleaños de {{name}}"
+  },
+  "cookie": {
+    "title": "Usamos cookies",
+    "desc": "Usamos cookies para mejorar tu experiencia.",
+    "policy": "Política de privacidad",
+    "accept": "Aceptar",
+    "decline": "Rechazar"
+  },
+  "landing": {
+    "hero": {
+      "badge": "Estamos contratando",
+      "title": "Construye tu carrera con nosotros",
+      "subtitle": "Somos un equipo apasionado por el producto, los datos y las personas. Crece en un entorno que valora la autonomía, la diversidad y el impacto real.",
+      "ctaPrimary": "Ver vacantes",
+      "ctaSecondary": "Conoce la cultura"
+    },
+    "stats": {
+      "people": "Personas en el equipo",
+      "nps": "eNPS",
+      "remote": "Trabajo remoto",
+      "tenure": "Antigüedad media"
+    },
+    "values": {
+      "title": "Nuestros valores",
+      "subtitle": "Lo que nos mueve cada día",
+      "items": {
+        "people": { "title": "Personas primero", "desc": "Cuidamos a quienes cuidan nuestro producto y clientes." },
+        "ownership": { "title": "Dueño del resultado", "desc": "Autonomía con responsabilidad: tú decides y entregas." },
+        "growth": { "title": "Crecimiento continuo", "desc": "Planes de carrera, mentoría y presupuesto de aprendizaje." },
+        "diversity": { "title": "Diversidad", "desc": "Los equipos diversos construyen mejores productos." },
+        "transparency": { "title": "Transparencia", "desc": "Metas, números y decisiones abiertas para todos." },
+        "balance": { "title": "Equilibrio", "desc": "Horario flexible y respeto por tu tiempo." }
+      }
+    },
+    "benefits": {
+      "title": "Beneficios",
+      "subtitle": "Un paquete pensado para tu bienestar",
+      "items": {
+        "health": "Plan médico y dental",
+        "remote": "Trabajo remoto o híbrido",
+        "learning": "Presupuesto anual de aprendizaje",
+        "vacation": "Vacaciones flexibles",
+        "equity": "Stock options",
+        "wellness": "Gympass y apoyo psicológico"
+      }
+    },
+    "featured": {
+      "title": "Vacantes destacadas",
+      "subtitle": "Posiciones abiertas ahora",
+      "viewAll": "Ver todas las vacantes"
+    },
+    "testimonials": {
+      "title": "Lo que dice nuestra gente",
+      "t1": "En tres años crecí de junior a senior con apoyo real del liderazgo. El mejor ambiente que he vivido.",
+      "t2": "La autonomía que tengo aquí me hace dueña de mi trabajo. Las metas son claras y el equipo es increíble.",
+      "t3": "Cultura remota de verdad: documentación, ritos asíncronos y respeto al foco. Muy recomendable."
+    },
+    "cta": {
+      "title": "¿Listo para el siguiente paso?",
+      "subtitle": "Revisa nuestras vacantes y postúlate en minutos.",
+      "button": "Ver vacantes"
+    },
+    "footer": {
+      "tagline": "Gestión de personas para equipos que crecen rápido.",
+      "rights": "Todos los derechos reservados.",
+      "privacy": "Privacidad",
+      "docs": "Documentación",
+      "help": "Ayuda"
+    }
+  },
+  "jobs": {
+    "title": "Vacantes abiertas",
+    "subtitle": "Encuentra la oportunidad ideal para ti",
+    "search": "Buscar vacante...",
+    "viewJob": "Ver vacante",
+    "apply": "Postularse",
+    "openings": "{{count}} vacante",
+    "openings_other": "{{count}} vacantes",
+    "candidates": "{{count}} candidato",
+    "candidates_other": "{{count}} candidatos",
+    "empty": "No hay vacantes con estos filtros.",
+    "requirements": "Requisitos",
+    "benefits": "Beneficios",
+    "about": "Sobre la vacante",
+    "salaryRange": "Rango salarial",
+    "filters": {
+      "allDepartments": "Todos los departamentos",
+      "allModes": "Todos los regímenes"
+    },
+    "levels": { "junior": "Junior", "mid": "Semi-senior", "senior": "Senior", "lead": "Lead" },
+    "modes": { "remote": "Remoto", "hybrid": "Híbrido", "onsite": "Presencial" },
+    "statuses": { "open": "Abierta", "paused": "Pausada", "closed": "Cerrada" },
+    "applyForm": {
+      "title": "Postularse a {{job}}",
+      "name": "Nombre completo",
+      "email": "Correo",
+      "phone": "Teléfono",
+      "linkedin": "LinkedIn",
+      "message": "Mensaje (opcional)",
+      "submit": "Enviar postulación",
+      "success": "¡Postulación enviada con éxito!"
+    }
+  },
+  "about": {
+    "title": "Sobre Nimbus",
+    "subtitle": "Tecnología para la gestión de personas, hecha por personas.",
+    "storyTitle": "Nuestra historia",
+    "story": "Fundada en 2018, Nimbus nació para simplificar la gestión de personas en empresas que crecen rápido. Hoy somos un equipo multidisciplinario distribuido por Brasil.",
+    "missionTitle": "Misión",
+    "mission": "Hacer la gestión de personas humana, simple y basada en datos.",
+    "visionTitle": "Visión",
+    "vision": "Ser la plataforma de RR. HH. preferida por las empresas que ponen a las personas primero.",
+    "statsTitle": "Nimbus en números"
+  },
+  "contact": {
+    "title": "Hablemos",
+    "subtitle": "¿Dudas sobre vacantes o procesos? Estamos aquí.",
+    "name": "Nombre",
+    "email": "Correo",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "send": "Enviar mensaje",
+    "success": "¡Mensaje enviado! Te responderemos pronto.",
+    "infoTitle": "Otras formas de contacto",
+    "email_": "Correo",
+    "phone": "Teléfono",
+    "address": "Dirección"
+  },
+  "auth": {
+    "loginTitle": "Bienvenido de nuevo",
+    "loginSubtitle": "Accede al panel de RR. HH.",
+    "registerTitle": "Crear cuenta",
+    "registerSubtitle": "Empieza a gestionar tu equipo",
+    "forgotTitle": "Recuperar contraseña",
+    "forgotSubtitle": "Te enviaremos un enlace de restablecimiento",
+    "email": "Correo",
+    "password": "Contraseña",
+    "name": "Nombre",
+    "remember": "Recuérdame",
+    "forgot": "¿Olvidaste la contraseña?",
+    "loginCta": "Entrar",
+    "loggingIn": "Entrando...",
+    "registerCta": "Crear cuenta",
+    "registering": "Creando...",
+    "forgotCta": "Enviar enlace",
+    "sending": "Enviando...",
+    "backToLogin": "Volver al inicio de sesión",
+    "noAccount": "¿No tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "agree": "Acepto los términos de uso y la política de privacidad.",
+    "loginError": "No se pudo autenticar. Revisa los datos.",
+    "loginSuccess": "¡Sesión iniciada con éxito!",
+    "registerSuccess": "¡Cuenta creada con éxito!",
+    "forgotSuccess": "Si el correo existe, enviamos un enlace de recuperación.",
+    "demoTitle": "Cuenta demo",
+    "demoHint": "Cualquier correo y contraseña también funcionan.",
+    "errors": { "agree": "Debes aceptar los términos." }
+  },
+  "dashboard": {
+    "title": "Panel",
+    "welcome": "Hola, {{name}} — aquí está el panorama del equipo.",
+    "kpis": {
+      "headcount": "Headcount",
+      "turnover": "Rotación",
+      "absenteeism": "Ausentismo",
+      "payroll": "Costo de nómina"
+    },
+    "headcountTitle": "Evolución del headcount",
+    "departmentTitle": "Distribución por departamento",
+    "hiresTitle": "Contrataciones vs Bajas",
+    "birthdaysTitle": "Cumpleaños del mes",
+    "noBirthdays": "Sin cumpleaños este mes.",
+    "pendingTitle": "Solicitudes pendientes",
+    "noPending": "Sin solicitudes pendientes.",
+    "hires": "Contrataciones",
+    "terminations": "Bajas"
+  },
+  "employees": {
+    "title": "Empleados",
+    "subtitle": "Gestiona el equipo y los perfiles",
+    "new": "Nuevo empleado",
+    "viewProfile": "Ver perfil",
+    "viewGrid": "Tarjetas",
+    "viewTable": "Tabla",
+    "columns": {
+      "name": "Nombre",
+      "role": "Cargo",
+      "department": "Departamento",
+      "manager": "Responsable",
+      "admission": "Ingreso",
+      "salary": "Salario",
+      "status": "Estado",
+      "contract": "Contrato"
+    },
+    "statuses": { "active": "Activo", "vacation": "Vacaciones", "leave": "Ausente", "terminated": "Baja" },
+    "contracts": { "clt": "Tiempo completo", "pj": "Contratista", "intern": "Prácticas" },
+    "filters": {
+      "allDepartments": "Todos los departamentos",
+      "allStatuses": "Todos los estados",
+      "allContracts": "Todos los contratos"
+    },
+    "profile": {
+      "title": "Perfil del empleado",
+      "contact": "Contacto",
+      "job": "Datos profesionales",
+      "tenure": "Antigüedad",
+      "documents": "Documentos",
+      "history": "Historial",
+      "doc1": "Contrato de trabajo.pdf",
+      "doc2": "Documentos de identidad.pdf",
+      "doc3": "Comprobante de domicilio.pdf",
+      "event1": "Ingreso",
+      "event2": "Promoción a senior",
+      "event3": "Última evaluación de desempeño"
+    },
+    "removed": "Empleado eliminado."
+  },
+  "ats": {
+    "title": "Reclutamiento",
+    "subtitle": "Sigue a los candidatos por el pipeline",
+    "allJobs": "Todas las vacantes",
+    "dragHint": "Arrastra para mover de etapa",
+    "dropHere": "Suelta aquí",
+    "moved": "Candidato movido a {{stage}}",
+    "moveTo": "Mover a",
+    "candidate": {
+      "title": "Candidato",
+      "appliedFor": "Vacante",
+      "source": "Origen",
+      "appliedAt": "Postulación",
+      "rating": "Valoración",
+      "resume": "Resumen del CV",
+      "stage": "Etapa"
+    }
+  },
+  "stages": {
+    "triagem": "Cribado",
+    "entrevista": "Entrevista",
+    "teste": "Prueba",
+    "proposta": "Oferta",
+    "contratado": "Contratado",
+    "reprovado": "Rechazado"
+  },
+  "time": {
+    "title": "Asistencia",
+    "subtitle": "Registros, retrasos y banco de horas",
+    "from": "Desde",
+    "to": "Hasta",
+    "columns": {
+      "employee": "Empleado",
+      "date": "Fecha",
+      "clockIn": "Entrada",
+      "clockOut": "Salida",
+      "late": "Retraso",
+      "balance": "Banco de horas",
+      "status": "Estado"
+    },
+    "statuses": { "present": "Presente", "late": "Retraso", "absent": "Falta", "remote": "Remoto" },
+    "lateBy": "{{min}} min",
+    "summary": {
+      "present": "Presencias",
+      "late": "Retrasos",
+      "absent": "Faltas",
+      "balance": "Saldo del banco"
+    },
+    "empty": "Sin registros en el período."
+  },
+  "leave": {
+    "title": "Ausencias",
+    "subtitle": "Aprueba solicitudes y ve el calendario del equipo",
+    "new": "Nueva solicitud",
+    "columns": {
+      "employee": "Empleado",
+      "type": "Tipo",
+      "period": "Período",
+      "days": "Días",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "types": { "vacation": "Vacaciones", "sick": "Baja médica", "personal": "Personal", "maternity": "Maternidad", "remote": "Remoto" },
+    "statuses": { "pending": "Pendiente", "approved": "Aprobada", "rejected": "Rechazada" },
+    "daysCount": "{{count}} día",
+    "daysCount_other": "{{count}} días",
+    "approve": "Aprobar",
+    "reject": "Rechazar",
+    "approved": "Solicitud aprobada.",
+    "rejected": "Solicitud rechazada.",
+    "resolved": "Resuelta",
+    "pendingTab": "Pendientes",
+    "calendarTab": "Calendario",
+    "empty": "Sin solicitudes."
+  },
+  "payroll": {
+    "title": "Nómina",
+    "subtitle": "Recibos por período",
+    "period": "Período",
+    "total": "Costo total de nómina",
+    "headcount": "Empleados",
+    "average": "Promedio por empleado",
+    "export": "Exportar",
+    "exported": "Recibo exportado (mock).",
+    "gross": "Bruto",
+    "net": "Neto",
+    "deductionsTotal": "Descuentos",
+    "items": {
+      "baseSalary": "Salario base",
+      "benefits": "Beneficios",
+      "bonus": "Bono",
+      "inss": "Seguridad social",
+      "irrf": "Impuesto a la renta",
+      "transport": "Transporte"
+    }
+  },
+  "settings": {
+    "title": "Ajustes",
+    "subtitle": "Gestiona tu cuenta, empresa y notificaciones",
+    "tabs": { "profile": "Perfil", "company": "Empresa", "departments": "Departamentos", "notifications": "Notificaciones" },
+    "profile": {
+      "name": "Nombre",
+      "email": "Correo",
+      "role": "Cargo",
+      "company": "Empresa",
+      "changePhoto": "Cambiar foto",
+      "save": "Guardar cambios",
+      "saved": "Perfil actualizado."
+    },
+    "company": {
+      "name": "Nombre",
+      "legalName": "Razón social",
+      "cnpj": "CNPJ",
+      "city": "Ciudad",
+      "save": "Guardar",
+      "saved": "Datos de la empresa guardados."
+    },
+    "departments": {
+      "desc": "Departamentos de la empresa y número de personas.",
+      "people": "{{count}} persona",
+      "people_other": "{{count}} personas"
+    },
+    "notifications": {
+      "email": "Correo",
+      "emailDesc": "Resúmenes y alertas por correo",
+      "push": "Push",
+      "pushDesc": "Notificaciones del navegador",
+      "candidates": "Candidatos",
+      "candidatesDesc": "Avisar sobre nuevos candidatos",
+      "leave": "Ausencias",
+      "leaveDesc": "Avisar sobre nuevas solicitudes",
+      "saved": "Preferencias guardadas."
+    }
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "desc": "La página que buscas no existe o fue movida.",
+    "home": "Volver al inicio",
+    "dashboard": "Ir al panel"
+  }
+}
